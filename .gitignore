@@ -1,0 +1,16 @@
+# Ignore target builds
+target/
+
+# Ignore node modules
+node_modules/
+
+# Ignore Solana/Anchor configs
+.DS_Store
+.env
+.mpl_token_metadata.json
+Anchor.toml.local
+
+# Ignore keypairs / secrets
+*.json
+!Anchor.toml
+!package.json
